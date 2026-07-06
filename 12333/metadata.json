@@ -1,0 +1,8 @@
+{
+  "name": "نظام إدارة معهد القرآن",
+  "description": "تطبيق لإدارة حلقات القرآن الكريم، إدخال التفقدي اليومي، وإصدار التقارير للمتميزين مع ميزة العمل دون اتصال بالإنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
